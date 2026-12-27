@@ -47,10 +47,10 @@ I came to this as a clinician, so the disease question comes first for me. Most 
 [selected work]{} [[all work →](work/index.qmd)]{}
 :::
 
-::: {.worklist-row}
+::: {.worklist-row .worklist-row--lead}
 ::: {.worklist-head}
 [Colonic motility on MR enterography in ulcerative colitis](work/studies/uc-motility/index.qmd){.worklist-title}
-[published]{.worklist-date}
+[published]{.worklist-date .is-live}
 :::
 ::: {.worklist-meta}
 In segments that look quiet on endoscopy, reduced motility was associated with MRI features of chronic structural damage.
@@ -61,7 +61,7 @@ In segments that look quiet on endoscopy, reduced motility was associated with M
 
 ::: {.worklist-row}
 ::: {.worklist-head}
-[Segment-level prediction of endoscopic activity in ulcerative colitis using magnetic resonance enterography and fecal calprotectin: a Bayesian multilevel study](work/studies/uc-mre-bayes/index.qmd){.worklist-title}
+[Bayesian prediction of segment-level activity in ulcerative colitis](work/studies/uc-mre-bayes/index.qmd){.worklist-title}
 [under review]{.worklist-date}
 :::
 ::: {.worklist-meta}
@@ -72,21 +72,10 @@ Estimates endoscopic activity in each colonic segment, with its uncertainty. ESG
 ::: {.worklist-row}
 ::: {.worklist-head}
 [IBD Imaging Digest](work/tools/ibd-digest/index.qmd){.worklist-title}
-[live tool]{.worklist-date}
+[live tool]{.worklist-date .is-live}
 :::
 ::: {.worklist-meta}
 Lightweight daily literature surveillance: fetches, ranks, and tiers new IBD imaging papers
-:::
-:::
-
-
-::: {.worklist-row}
-::: {.worklist-head}
-[Radiology Reports Pipeline](work/tools/reports-pipeline/index.qmd){.worklist-title}
-[paused]{.worklist-date}
-:::
-::: {.worklist-meta}
-De-identification and structuring of ~9,800 free-text abdominal radiology reports
 :::
 :::
 

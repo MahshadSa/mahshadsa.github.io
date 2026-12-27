@@ -470,6 +470,7 @@ hr {
     font-size: $fs-body-small;
     line-height: 1.4;
     color: $secondary;
+    text-wrap: balance;
     margin-bottom: 1.8rem;
   }
 
@@ -488,18 +489,6 @@ hr {
 
     p {
       margin-bottom: 1em;
-    }
-
-    // Drop cap (essay-initial): the opening letter of the bio, three lines
-    // deep, in link. The float keeps it beside lines one to three.
-    > p:first-child::first-letter {
-      float: left;
-      font-family: $font-display;
-      font-size: $fs-essay-initial;
-      font-weight: 500;
-      line-height: 0.7;
-      color: $link;
-      margin: 0.1em 0.1em 0 -0.02em;
     }
   }
 }
@@ -1277,7 +1266,7 @@ body, .navbar, .project-card, .hero-bio, .hero-name {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 220px;
   gap: 2.5rem;
-  align-items: center;
+  align-items: start;
   margin: 2rem 0 2.5rem;
 
   .hero-left { min-width: 0; }
@@ -1286,7 +1275,7 @@ body, .navbar, .project-card, .hero-bio, .hero-name {
 .hero-portrait {
   justify-self: end;
   width: max-content;
-  margin: 0;
+  margin: 0.6rem 0 0; // optical: level with the capitals of the name
 }
 
 // Portrait: 1px rule border, 8px radius, nothing else.
@@ -1348,7 +1337,6 @@ body, .navbar, .project-card, .hero-bio, .hero-name {
       line-height: 1.5;
 
       p { margin-bottom: 0.6em; }
-      > p:first-child::first-letter { font-size: 5.6rem; }
     }
 
     + .worklist {
@@ -1435,6 +1423,9 @@ body, .navbar, .project-card, .hero-bio, .hero-name {
     color: $secondary;
     white-space: nowrap;
     flex-shrink: 0;
+
+    // Published and live work in sage; everything else stays slate.
+    &.is-live { color: $link; }
   }
 
   .worklist-meta {
@@ -1446,6 +1437,18 @@ body, .navbar, .project-card, .hero-bio, .hero-name {
 
     p { margin-bottom: 0.4rem; }
     > p:last-child { margin-bottom: 0; }
+  }
+
+  // Lead row: the published paper, larger title and a quieter citation.
+  &.worklist-row--lead {
+    .worklist-meta p + p {
+      font-size: $fs-caption;
+      color: $secondary;
+    }
+
+    @media (min-width: 541px) {
+      .worklist-title { font-size: 1.75rem; line-height: 1.2; }
+    }
   }
 
   // Work listing rows (work-item.ejs): one line of tags under the meta.
