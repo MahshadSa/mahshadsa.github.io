@@ -4,7 +4,7 @@ pagetitle: "Bayesian MRE Prediction of UC Activity"
 description: "Under review. A Bayesian multilevel model combining MR enterography and fecal calprotectin to estimate endoscopic activity in each colonic segment in UC."
 date: 2026-06-09
 status: "under review"
-date-modified: 2026-10-17
+date-modified: 2026-12-27
 categories: [research, IBD, Bayesian, MRE, UC]
 draft: false
 ---
@@ -53,6 +53,8 @@ The study shows how segment-level MRE features and a patient-level biomarker can
 
 ---
 
-First-author study, in collaboration with Motilent Ltd. (London). Oral presentation at ESGAR 2026, Montpellier. Manuscript in final co-author review before submission to *Alimentary Pharmacology & Therapeutics*.
+First-author study, in collaboration with Motilent Ltd. (London). Oral presentation at ESGAR 2026, Montpellier. Manuscript under review.
+
+*Last updated: December 2026.*
 
 :::
