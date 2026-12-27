@@ -2,7 +2,7 @@
 title: "Work"
 subtitle: "Studies and research software"
 description: "Studies and research software for quantitative MRI, inflammatory bowel disease imaging, and clinical research workflows."
-date-modified: 2026-09-15
+date-modified: 2026-12-27
 schema-type: CollectionPage
 listing:
   - id: studies-list
@@ -24,7 +24,7 @@ listing:
 toc: false
 ---
 
-Quantitative and computational work at the intersection of clinical imaging, IBD, and applied AI. The studies are research heading to publication; the tools are software built to support that work, some deployed and in active use, others experiments that earned their place by teaching something useful.
+Quantitative and computational work at the intersection of clinical imaging, IBD, and applied AI. The studies are first-author research, published or under review; the tools are software built to support that work, some deployed and in active use, others experiments that earned their place by teaching something useful.
 
 ## Studies
 

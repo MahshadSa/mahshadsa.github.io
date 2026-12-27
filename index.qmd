@@ -3,7 +3,7 @@ title: "Mahshad Sarikhani"
 pagetitle: "Mahshad Sarikhani, MD | Quantitative MRI & IBD Imaging"
 title-prefix: ""
 description: "Physician-researcher in quantitative MR enterography for ulcerative colitis: colonic motility, Bayesian modelling of disease activity, and clinical AI."
-date-modified: 2026-11-05
+date-modified: 2026-12-27
 schema-type: ProfilePage
 toc: false
 listing:
@@ -25,6 +25,7 @@ listing:
 [Mahshad *Sarikhani*]{.hero-name data-semantic-h1="true"}
 
 [MD · quantitative and computational methods for IBD imaging]{.hero-tagline}
+[Department of Radiology, Shariati Hospital, Tehran University of Medical Sciences]{.hero-affiliation}
 
 ::: {.hero-bio}
 A doctor who codes. I work on quantitative imaging in inflammatory bowel disease: how to turn an MRI finding into a measurement we can trust, and how to know when that measurement is useful.
@@ -49,20 +50,22 @@ I came to this as a clinician, so the disease question comes first for me. Most 
 ::: {.worklist-row}
 ::: {.worklist-head}
 [Colonic motility on MR enterography in ulcerative colitis](work/studies/uc-motility/index.qmd){.worklist-title}
-[Nov 2026]{.worklist-date}
+[published]{.worklist-date}
 :::
 ::: {.worklist-meta}
-Published in *Inflammatory Bowel Diseases*, [doi:10.1093/ibd/izag210](https://doi.org/10.1093/ibd/izag210). ESGAR 2026 oral and ECCO 2026 poster.
+In segments that look quiet on endoscopy, reduced motility was associated with MRI features of chronic structural damage.
+
+*Inflammatory Bowel Diseases*, November 2026, [doi:10.1093/ibd/izag210](https://doi.org/10.1093/ibd/izag210). Co-authors include Alex Menys (Motilent, London) and Jean-Frédéric Colombel (Icahn School of Medicine at Mount Sinai). ESGAR 2026 oral, ECCO 2026 poster.
 :::
 :::
 
 ::: {.worklist-row}
 ::: {.worklist-head}
 [Segment-level prediction of endoscopic activity in ulcerative colitis using magnetic resonance enterography and fecal calprotectin: a Bayesian multilevel study](work/studies/uc-mre-bayes/index.qmd){.worklist-title}
-[Sep 2026]{.worklist-date}
+[under review]{.worklist-date}
 :::
 ::: {.worklist-meta}
-Under review · ESGAR 2026 oral  
+Estimates endoscopic activity in each colonic segment, with its uncertainty. ESGAR 2026 oral.
 :::
 :::
 

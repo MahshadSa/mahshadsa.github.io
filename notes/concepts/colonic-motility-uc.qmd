@@ -1,8 +1,8 @@
 ---
-title: "What Colonic Motility Actually Means (And Why That Depends on Who You Ask)"
-pagetitle: "What Colonic Motility Means in UC"
+title: "Why colonic motility is hard to measure in ulcerative colitis"
+pagetitle: "Measuring Colonic Motility in UC"
 description: "Motility means different things depending on who you ask. What two years of work on it in UC taught me, and why it is harder to measure than it sounds."
-date-modified: 2026-10-17
+date-modified: 2026-12-27
 date: 2026-05-14
 categories: [UC, motility, MRI, IBD, GIQuant]
 maturity: sprout

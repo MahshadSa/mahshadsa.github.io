@@ -435,7 +435,16 @@ hr {
     // Block, so the parent paragraph's strut does not set the line box.
     display: block;
     line-height: 1.3;
-    margin-bottom: 2.2rem;
+    margin-bottom: 0.35rem;
+  }
+
+  // Affiliation: sits under the tagline as part of the same unit.
+  .hero-affiliation {
+    display: block;
+    font-size: $fs-body-small;
+    line-height: 1.4;
+    color: $secondary;
+    margin-bottom: 1.8rem;
   }
 
   .hero-bio {
@@ -1285,7 +1294,7 @@ body, .navbar, .project-card, .hero-bio, .hero-name {
     .hero-left { display: contents; }
     .hero-name { grid-area: name; margin: 0 0 0.35rem; }
     .hero-left > p { grid-area: tagline; margin: 0; }
-    .hero-tagline { margin-bottom: 0; }
+    .hero-affiliation { margin-bottom: 0; }
     .hero-bio { grid-area: bio; margin-top: 1.25rem; }
     .hero-bio p:last-child { margin-bottom: 0; }
   }
@@ -1393,12 +1402,8 @@ body, .navbar, .project-card, .hero-bio, .hero-name {
     margin-top: 0.5rem;
   }
 
-  // Recent-notes rows (hero-note.ejs): maturity word after the title.
-  .note-title-line {
-    min-width: 0;
-
-    .maturity-tag { margin-left: 0.5rem; }
-  }
+  // Recent-notes rows (hero-note.ejs).
+  .note-title-line { min-width: 0; }
 }
 
 @media (max-width: 540px) {
