@@ -38,3 +38,7 @@ Public. The pipeline works for bilingual libraries. Known limitations: HEIC imag
 - [Source code](https://github.com/MahshadSa/bookshelf-scanner)
 
 :::
+
+::: {.home-links}
+[All work →](../../index.qmd)
+:::

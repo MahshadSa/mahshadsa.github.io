@@ -1,5 +1,5 @@
 ---
-title: "What I Mean When I Say Colonic Motility"
+title: "What I mean when I say colonic motility"
 description: "What the colon actually does, what cine MRI sees, and why a quantitative motility score is only one view of a much larger system."
 date-modified: 2026-10-17
 date: 2026-09-06

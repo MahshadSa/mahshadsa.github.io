@@ -218,6 +218,32 @@ async function normalizeTitleSeparator(directory = normalizedOutputDirectory) {
   }
 }
 
+// Quarto marks a navbar item current only on its own page. Pages inside a
+// section mark the section, so study pages show Work and notes show Notes.
+async function markCurrentSection(section: string) {
+  const link = new RegExp(
+    `<a class="nav-link" (href="[^"]*\\b${section}/index\\.html")`,
+  );
+  async function visit(directory: string) {
+    for await (const entry of Deno.readDir(directory)) {
+      const path = `${directory}/${entry.name}`;
+      if (entry.isDirectory) {
+        await visit(path);
+      } else if (entry.name.endsWith(".html")) {
+        const html = await Deno.readTextFile(path);
+        const marked = html.replace(
+          link,
+          '<a class="nav-link active" $1 aria-current="true"',
+        );
+        if (marked !== html) await Deno.writeTextFile(path, marked);
+      }
+    }
+  }
+  await visit(`${normalizedOutputDirectory}/${section}`);
+}
+
+await markCurrentSection("work");
+await markCurrentSection("notes");
 await finalizeHomepageHeading();
 await normalizeSitemap();
 await normalizeTitleSeparator();

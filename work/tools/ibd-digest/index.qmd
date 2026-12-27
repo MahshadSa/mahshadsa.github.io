@@ -395,3 +395,7 @@ The digest stays what it is: a personal surveillance tool that supports my resea
 
 *Last updated: October 2026.*
 :::
+
+::: {.home-links}
+[All work →](../../index.qmd)
+:::

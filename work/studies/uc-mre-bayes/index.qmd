@@ -13,6 +13,8 @@ draft: false
 
 *How much can MR enterography and fecal calprotectin tell us about endoscopic activity in individual colonic segments?*
 
+Manuscript under review. Oral presentation at ESGAR 2026, Montpellier.
+
 ## Background
 
 Treat-to-target strategies in UC, codified by the STRIDE-II consensus, require repeated objective confirmation of mucosal healing. In practice, this demand defaults to colonoscopy, an invasive, resource-intensive procedure that is difficult to justify at the frequency modern monitoring protocols require.
@@ -53,8 +55,12 @@ The study shows how segment-level MRE features and a patient-level biomarker can
 
 ---
 
-First-author study, in collaboration with Motilent Ltd. (London). Oral presentation at ESGAR 2026, Montpellier. Manuscript under review.
+First-author study, in collaboration with Motilent Ltd. (London).
 
 *Last updated: December 2026.*
 
+:::
+
+::: {.home-links}
+[All work →](../../index.qmd)
 :::

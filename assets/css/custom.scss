@@ -822,13 +822,15 @@ table {
 }
 
 // ── Footer ───────────────────────────────────────────
-// Rule and text span the reading page from the text edge; phones keep a
-// 16px gutter.
+// Rule and text span the reading page from the text edge. Below 992px the
+// gutter matches Quarto's own page grid: 3em of body text, 1.5em on phones.
 .nav-footer {
   @include small-caps($fs-label-sm);
   color: $secondary;
   border-top: 1px solid $rule;
   width: min(#{$reading-text}, calc(100% - 32px));
+  @media (max-width: 991.98px) { width: calc(100% - 6 * #{$fs-body}); }
+  @media (max-width: 767.98px) { width: calc(100% - 3 * #{$fs-body}); }
   margin: 5rem auto 0;
   padding: 1.5rem 0;
   text-align: left;
@@ -1328,7 +1330,7 @@ body, .navbar, .project-card, .hero-bio, .hero-name {
   .hero-section--split {
     margin-bottom: 1.25rem;
 
-    .hero-tagline { font-size: $fs-label-sm; line-height: 1.2; }
+    .hero-tagline { font-size: $fs-label-sm; }
     .hero-affiliation { font-size: $fs-caption; line-height: 1.35; }
 
     .hero-bio {
@@ -1435,7 +1437,7 @@ body, .navbar, .project-card, .hero-bio, .hero-name {
     margin-top: 0.25rem;
     line-height: 1.55;
 
-    p { margin-bottom: 0.4rem; }
+    p { margin-bottom: 0.4rem; text-wrap: pretty; }
     > p:last-child { margin-bottom: 0; }
   }
 
@@ -1476,7 +1478,7 @@ body, .navbar, .project-card, .hero-bio, .hero-name {
   font-size: $fs-body-small;
   color: $secondary;
 
-  p { margin: 0; }
+  p { margin: 0; text-wrap: balance; }
 }
 
 .reference-list,

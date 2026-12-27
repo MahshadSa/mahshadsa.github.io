@@ -1,5 +1,5 @@
 ---
-title: "The English Bias in Medical AI: What Gets Lost When Models Read Radiology Reports"
+title: "The English bias in medical AI: what gets lost when models read radiology reports"
 pagetitle: "English Bias in Medical AI"
 description: "Reading BABEL by R.F. Kuang made me think about how LLMs handle meaning across languages, and what that costs us in clinical settings."
 date-modified: 2026-10-17

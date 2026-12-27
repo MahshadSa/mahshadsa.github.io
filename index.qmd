@@ -75,7 +75,7 @@ Estimates endoscopic activity in each colonic segment, with its uncertainty. ESG
 [live tool]{.worklist-date .is-live}
 :::
 ::: {.worklist-meta}
-Lightweight daily literature surveillance: fetches, ranks, and tiers new IBD imaging papers
+Lightweight daily surveillance that fetches, ranks and tiers new IBD imaging papers
 :::
 :::
 

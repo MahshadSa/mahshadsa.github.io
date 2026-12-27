@@ -52,3 +52,7 @@ The near-term milestone and the longer-term direction. Tie it back to the resear
 :::
 
 :::
+
+::: {.home-links}
+[All work →](../../index.qmd)
+:::

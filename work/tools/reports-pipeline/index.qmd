@@ -107,3 +107,7 @@ The public repository holds the code with synthetic-only tests. No patient data 
 *Last updated: October 2026.*
 
 :::
+
+::: {.home-links}
+[All work →](../../index.qmd)
+:::

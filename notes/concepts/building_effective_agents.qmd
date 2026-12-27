@@ -1,5 +1,5 @@
 ---
-title: "Archived Notes: Anthropic’s Building Effective Agents" 
+title: "Archived notes: Anthropic’s Building Effective Agents" 
 pagetitle: "Building Effective Agents: Notes"
 description: "Notes on the spectrum between rigid clinical workflows and autonomous agents."
 date-modified: 2026-10-17

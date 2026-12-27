@@ -46,3 +46,7 @@ Where this is in its lifecycle: manuscript in preparation, under review, present
 *Presentation or publication line. Venue, location, date.*
 
 :::
+
+::: {.home-links}
+[All work →](../../index.qmd)
+:::

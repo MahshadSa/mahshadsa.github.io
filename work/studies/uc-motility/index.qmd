@@ -16,9 +16,7 @@ Published in *Inflammatory Bowel Diseases* (advance access, November 2026). [doi
 
 *Association of colonic motility on magnetic resonance enterography with endoscopic disease activity and chronic structural damage in ulcerative colitis.* Sarikhani M, Menys A, Torabi A, Amouei M, Vahedi H, Sima AR, Naim I, Kolahdoozan S, Bhatnagar G, Colombel JF, Radmard AR.
 
-<!-- TODO: add the Zenodo software DOI for the motility analysis if one exists; none was found in this repository -->
-
-**Main result.** In segments with low or absent endoscopic activity, reduced motility was associated with MRI features of chronic structural damage. Across the cohort, motility distinguished any endoscopic activity from none with an AUC of 0.83.
+**Main result.** In segments with low or absent endoscopic activity, reduced motility was associated with MRI features of chronic structural damage. Motility distinguished any endoscopic activity from none with an AUC of 0.83.
 
 ## Background
 
@@ -64,6 +62,10 @@ This paper and the [Bayesian activity study](../uc-mre-bayes/index.qmd) are two 
 
 *Last updated: December 2026.*
 
+:::
+
+::: {.home-links}
+[All work →](../../index.qmd)
 :::
 
 ```{=html}
