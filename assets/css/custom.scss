@@ -262,6 +262,22 @@ button:focus-visible,
 .btn:focus,
 .form-control:focus { box-shadow: none; }
 
+// ── Skip link ────────────────────────────────────────
+// Hidden until focused by keyboard, then sits over the navbar.
+.skip-link {
+  position: fixed;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 2000;
+  padding: 0.5rem 1rem;
+  background: $raised;
+  border: 1px solid $rule;
+  border-radius: $radius-small;
+  transform: translateY(-200%);
+
+  &:focus { transform: none; }
+}
+
 // ── Navbar ───────────────────────────────────────────
 // Words in small caps, ink at rest, mauve-deep on hover. The header sits
 // in the 1040px page width.

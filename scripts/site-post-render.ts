@@ -186,6 +186,11 @@ async function normalizeSitemap() {
 // separator for " | " in the tab title and the Open Graph / Twitter titles.
 const EN_DASH = String.fromCharCode(0x2013);
 
+// The same pass puts a skip link first in the body: Quarto places
+// include-before-body content inside <main>, after the navbar.
+const SKIP_LINK =
+  '<a class="skip-link" href="#quarto-document-content">Skip to main content</a>';
+
 async function normalizeTitleSeparator(directory = normalizedOutputDirectory) {
   for await (const entry of Deno.readDir(directory)) {
     const path = `${directory}/${entry.name}`;
@@ -204,6 +209,10 @@ async function normalizeTitleSeparator(directory = normalizedOutputDirectory) {
           "g",
         ),
         "$1 | ",
+      )
+      .replace(
+        /(<body\b[^>]*>)(?!<a class="skip-link")/,
+        html.includes('id="quarto-document-content"') ? `$1${SKIP_LINK}` : "$1",
       );
     if (normalized !== html) await Deno.writeTextFile(path, normalized);
   }

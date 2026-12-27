@@ -56,10 +56,13 @@ website:
         href: log.qmd
     right:
       - icon: github
+        aria-label: "GitHub"
         href: https://github.com/MahshadSa
       - icon: mortarboard-fill
+        aria-label: "Google Scholar"
         href: https://scholar.google.com/citations?user=iKhNW9AAAAAJ
       - icon: envelope-fill
+        aria-label: "Email"
         href: "mailto:mahshadsarikhani9696@gmail.com"
 
   page-footer:

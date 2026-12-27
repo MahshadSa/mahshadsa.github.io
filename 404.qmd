@@ -1,0 +1,17 @@
+---
+title: "Page not found"
+description: "This address does not match a page on Mahshad Sarikhani's site."
+body-classes: hide-title-meta
+date-modified: 2026-12-27
+search: false
+toc: false
+format:
+  html:
+    include-in-header:
+      - text: |
+          <meta name="robots" content="noindex">
+---
+
+This address does not match a page here. The page may have moved, or the link may be mistyped.
+
+You can go to the [home page](/index.qmd), [all studies and tools](/work/index.qmd), the [CV](/cv/index.qmd) or the [notes](/notes/index.qmd).

@@ -103,5 +103,5 @@ De-identification and structuring of ~9,800 free-text abdominal radiology report
 :::
 
 ::: {.home-links}
-Also on [LinkedIn](https://www.linkedin.com/in/mahshad-sarikhani-md-297b9a26b) and [ORCID](https://orcid.org/0000-0002-0475-3064).
+Also on [Google Scholar](https://scholar.google.com/citations?user=iKhNW9AAAAAJ), [LinkedIn](https://www.linkedin.com/in/mahshad-sarikhani-md-297b9a26b) and [ORCID](https://orcid.org/0000-0002-0475-3064).
 :::
