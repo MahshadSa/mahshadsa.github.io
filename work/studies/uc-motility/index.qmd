@@ -4,13 +4,21 @@ pagetitle: "Colonic Motility in Ulcerative Colitis"
 description: "Published in Inflammatory Bowel Diseases: whether colonic motility on MR enterography tracks endoscopic activity and chronic structural damage in UC."
 date: 2026-11-04
 status: "published"
-date-modified: 2026-11-05
+date-modified: 2026-12-27
 categories: [research, IBD, MRE, UC, motility]
 ---
 
 ::: {.project-card}
 
 *Whether the movement of the colon, measured non-invasively on MRI, reflects how inflamed and how structurally damaged the bowel is in ulcerative colitis.*
+
+Published in *Inflammatory Bowel Diseases* (advance access, November 2026). [doi:10.1093/ibd/izag210](https://doi.org/10.1093/ibd/izag210)
+
+*Association of colonic motility on magnetic resonance enterography with endoscopic disease activity and chronic structural damage in ulcerative colitis.* Sarikhani M, Menys A, Torabi A, Amouei M, Vahedi H, Sima AR, Naim I, Kolahdoozan S, Bhatnagar G, Colombel JF, Radmard AR.
+
+<!-- TODO: add the Zenodo software DOI for the motility analysis if one exists; none was found in this repository -->
+
+**Main result.** In segments with low or absent endoscopic activity, reduced motility was associated with MRI features of chronic structural damage. Across the cohort, motility distinguished any endoscopic activity from none with an AUC of 0.83.
 
 ## Background
 
@@ -46,18 +54,6 @@ The implication is twofold. Persistent dysmotility may help explain why some pat
 
 ---
 
-## Status
-
-Published in *Inflammatory Bowel Diseases* (advance access, November 2026). [doi:10.1093/ibd/izag210](https://doi.org/10.1093/ibd/izag210)
-
-*Association of colonic motility on magnetic resonance enterography with endoscopic disease activity and chronic structural damage in ulcerative colitis.* Sarikhani M, Menys A, Torabi A, Amouei M, Vahedi H, Sima AR, Naim I, Kolahdoozan S, Bhatnagar G, Colombel JF, Radmard AR.
-
-Findings were presented as an oral presentation at ESGAR 2026 and as a poster at ECCO 2026.
-
-<!-- TODO: add the Zenodo software DOI for the motility analysis if one exists; none was found in this repository -->
-
----
-
 ## Companion study
 
 This paper and the [Bayesian activity study](../uc-mre-bayes/index.qmd) are two questions asked of one prospective cohort: 49 adults with UC, 30 controls, and 245 colonic segments. This one asks whether colonic motion tracks endoscopic activity and chronic structural damage. The other asks how well MRE features and faecal calprotectin together estimate endoscopic activity in each segment. It is under review.
@@ -66,7 +62,7 @@ This paper and the [Bayesian activity study](../uc-mre-bayes/index.qmd) are two 
 
 *First-author study, in collaboration with Motilent Ltd. (London) and Prof. Jean-Frédéric Colombel, Icahn School of Medicine at Mount Sinai. Oral presentation at ESGAR 2026, Montpellier. Poster, ECCO 2026.*
 
-*Last updated: November 2026.*
+*Last updated: December 2026.*
 
 :::
 

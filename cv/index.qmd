@@ -2,7 +2,7 @@
 title: "CV"
 description: "Mahshad Sarikhani's research appointments, education, publications, presentations, software, and technical skills."
 body-classes: hide-title-meta
-date-modified: 2026-11-05
+date-modified: 2026-12-27
 toc: false
 ---
 
@@ -68,64 +68,6 @@ Awarded on full scholarship.
 
 :::
 
-## Oral *presentations*
-
-::: {.pub-entry}
-[Non-invasive Triage of Ulcerative Colitis Activity: A Bayesian Risk Stratification Model Integrating MR Enterography and Fecal Calprotectin]{.pub-title}
-
-[**Sarikhani M**, Menys A, Torabi A, Bhatnagar G, Colombel JF, Radmard AR, et al.]{.pub-authors}
-
-[*ESGAR 2026, Montpellier*. Oral presentation. First author; presented by Gauraang Bhatnagar.]{.pub-venue}
-:::
-
-::: {.pub-entry}
-[Colonic motility MRI as a quantitative biomarker in ulcerative colitis: validation against endoscopic disease activity]{.pub-title}
-
-[**Sarikhani M**, Menys A, Torabi A, Bhatnagar G, Colombel JF, Radmard AR, et al.]{.pub-authors}
-
-[*ESGAR 2026, Montpellier*. Oral presentation. First author; presented by Gauraang Bhatnagar.]{.pub-venue}
-:::
-
-## Posters
-
-::: {.pub-entry}
-[Decreased colonic peristalsis assessed with motility MRI is associated with chronic structural damage as well as disease activity against the Mayo Endoscopic Subscore]{.pub-title}
-
-[Menys A, **Sarikhani M**, Torabi A, Kolahdoozan S, Bhatnagar G, Colombel JF, Radmard AR, et al.]{.pub-authors}
-
-[*ECCO 2026, Stockholm*. Poster.]{.pub-venue}
-
-::: {.pub-links}
-[DOI](https://doi.org/10.1093/ecco-jcc/jjaf231.519)
-:::
-:::
-
-::: {.pub-entry}
-[Quantitative assessment of colon motility in ulcerative colitis using MRE: correlation with endoscopic disease activity]{.pub-title}
-
-[**Sarikhani M**, Naim I, Torabi A, Kolahdoozan S, Nouri Najafabadi A, Radmard AR, et al.]{.pub-authors}
-
-[*ECCO 2025, Berlin*. Poster. Presenting author.]{.pub-venue}
-
-::: {.pub-links}
-[DOI](https://doi.org/10.1093/ecco-jcc/jjae190.0729)
-:::
-:::
-
-## *Manuscripts*
-
-::: {.pub-entry}
-[Segment-level prediction of endoscopic activity in ulcerative colitis using magnetic resonance enterography and fecal calprotectin: a Bayesian multilevel study]{.pub-title}
-
-[**Sarikhani M**, Menys A, Torabi A, Bhatnagar G, Colombel JF, Radmard AR, et al.]{.pub-authors}
-
-[Under review.]{.pub-venue}
-
-::: {.pub-links}
-[Study page](../work/studies/uc-mre-bayes/index.qmd)
-:::
-:::
-
 ## Peer-reviewed *articles*
 
 ::: {.pub-entry}
@@ -173,6 +115,64 @@ Awarded on full scholarship.
 
 ::: {.pub-links}
 [DOI](https://www.jacc.org/doi/full/10.1016/j.jacc.2025.08.015)
+:::
+:::
+
+## *Manuscripts*
+
+::: {.pub-entry}
+[Segment-level prediction of endoscopic activity in ulcerative colitis using magnetic resonance enterography and fecal calprotectin: a Bayesian multilevel study]{.pub-title}
+
+[**Sarikhani M**, Menys A, Torabi A, Bhatnagar G, Colombel JF, Radmard AR, et al.]{.pub-authors}
+
+[Under review.]{.pub-venue}
+
+::: {.pub-links}
+[Study page](../work/studies/uc-mre-bayes/index.qmd)
+:::
+:::
+
+## Oral *presentations*
+
+::: {.pub-entry}
+[Non-invasive Triage of Ulcerative Colitis Activity: A Bayesian Risk Stratification Model Integrating MR Enterography and Fecal Calprotectin]{.pub-title}
+
+[**Sarikhani M**, Menys A, Torabi A, Bhatnagar G, Colombel JF, Radmard AR, et al.]{.pub-authors}
+
+[*ESGAR 2026, Montpellier*. Oral presentation. First author; presented by Gauraang Bhatnagar.]{.pub-venue}
+:::
+
+::: {.pub-entry}
+[Colonic motility MRI as a quantitative biomarker in ulcerative colitis: validation against endoscopic disease activity]{.pub-title}
+
+[**Sarikhani M**, Menys A, Torabi A, Bhatnagar G, Colombel JF, Radmard AR, et al.]{.pub-authors}
+
+[*ESGAR 2026, Montpellier*. Oral presentation. First author; presented by Gauraang Bhatnagar.]{.pub-venue}
+:::
+
+## Posters
+
+::: {.pub-entry}
+[Decreased colonic peristalsis assessed with motility MRI is associated with chronic structural damage as well as disease activity against the Mayo Endoscopic Subscore]{.pub-title}
+
+[Menys A, **Sarikhani M**, Torabi A, Kolahdoozan S, Bhatnagar G, Colombel JF, Radmard AR, et al.]{.pub-authors}
+
+[*ECCO 2026, Stockholm*. Poster.]{.pub-venue}
+
+::: {.pub-links}
+[DOI](https://doi.org/10.1093/ecco-jcc/jjaf231.519)
+:::
+:::
+
+::: {.pub-entry}
+[Quantitative assessment of colon motility in ulcerative colitis using MRE: correlation with endoscopic disease activity]{.pub-title}
+
+[**Sarikhani M**, Naim I, Torabi A, Kolahdoozan S, Nouri Najafabadi A, Radmard AR, et al.]{.pub-authors}
+
+[*ECCO 2025, Berlin*. Poster. Presenting author.]{.pub-venue}
+
+::: {.pub-links}
+[DOI](https://doi.org/10.1093/ecco-jcc/jjae190.0729)
 :::
 :::
 
